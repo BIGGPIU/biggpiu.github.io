@@ -12,6 +12,16 @@
 <html>
     <body>
         <div class="index">
+            <a href="#v3.0.0">3.0.0</a>
+                <br>
+                <a href="#v3.0.0-additions" class="a-tab">New Additions</a>
+                <br>
+                <a href="#v3.0.0-ranking" class="a-tab">Ranking Update</a>
+                <br>
+                <a href="#v3.0.0-table" class="a-tab">GLICKO-2 configs</a>
+                <br>
+                <a href="#v3.0.0-timeline" class="a-tab">Feature Timeline</a>    
+                <br>
             <a href="#v2.0.0">2.0.0</a>
                 <br>
                 <a href="#v2.0.0-additions" class="a-tab">New Additions</a>
@@ -47,7 +57,59 @@
         </div>
         <div class="main_body">
             <div class="text">
-                <h1 id="v1.1.2">v2.0.0</h1>
+                <h1 id="v3.0.0">v3.0.0</h1>
+                <div>
+                    <h2 id="v3.0.0-additions">New Addition</h2>
+                    <p>
+                        This change is technically months old but I havent mentioned it inside of a changelog. On the github 
+                        <a href="https://github.com/BIGGPIU/FateRank/releases">(https://github.com/BIGGPIU/FateRank/releases)</a> you can now find an overlay which you can download and use with TSH. I don't have a full guide but all you need to do is unzip the FateRankOverlay folder into your TSH/layouts folder and then add the overlay as you would add any other overlay. Make sure that the browser size is set as 1920x1080p. If you do not use TSH you can access any of these stat pages by going to 
+                        <a href="https://biggpiu.github.io/FateRank/?username=YOURNAMEHERE">https://biggpiu.github.io/FateRank/?username=YOURNAMEHERE</a>
+                        If you do not like the advertisement banner then turn it off with CSS.
+                    </p>
+                    <h2 id="v3.0.0-ranking">Ranking Methodology Changes</h2>
+                    <p>
+                        This update now adds elo degredation (when tournaments get older, they're gradually worth less) in 3 stages. The first stage is for tournaments that are still under 3 months old. These tournaments will give a majority of your elo and give the most elo. After a tournament is older than 3 months then the games from the tournament will be worth <strong>half as much.</strong> This will apply until the tournament is older than 6 months. Once a tournament is older than 6 months it will be worth <strong>A quarter as much.</strong> This change was made primarily to prevent what I refer to as <strong>The Serene Smile effect</strong> where someone could do poorly (no offense) at the start of the year and then start to do better towards the latter half of the year and then due to their poor performance (yet again, no offense) at the start of the year they'll have a lower placement that does not reflect their recent skill.
+                        <br><br>
+                        With this change, I believe the central idea of how the leaderboard works has also changed. Before this change most of the changes were made to accomodate Players who would never join tournaments and then occassionally come back and dominate. With this update though, the priority is moving from the people who could possibly come back to the game and win everything to the people who stick with the game and currently do well. This may lead to some people who deserve to be seed 1 in your tournament ending up as seed 15 but I believe this is where you should use your discretion as an organizer to place them where you believe they belong.
+                        <br><br>
+                        The amount of time for tournaments to "degrade" is not concrete and will likely change in the future. I will continue to monitor and make any changes if the need arises. If you believe there are any oversights or issues please make an issue on github and I will respond ASAP.
+
+                    </p>
+                    <h2 id="v3.0.0-table">GLICKO-2 Configs for each Degredation State</h2>
+                    <p>
+                        <table>
+                            <tr>
+                                <th>State</th>
+                                <th>Tau (Higher = More elo changes)</th>
+                            </tr>
+                            <tr>
+                                <td>Fresh (Less than 3 months old)</td>
+                                <td style="text-align: center;">1.0</td>
+                            </tr>
+                            <tr>
+                                <td>Decayed (less than 6 months old)</td>
+                                <td style="text-align: center;">0.5</td>
+                            </tr>
+                            <tr>
+                                <td>Stale (older than 6 months)</td>
+                                <td style="text-align: center;">0.25</td>
+                            </tr>
+                        </table>
+                    </p>
+                    <h2 id="v3.0.0-timeline">Feature Timelines</h2>
+                    <div>OBS Player popup (100% done)</div>
+                    <div class="feature_bar">
+                        <div class="feature_bar_inner" style="width:100%"></div>
+                    </div>
+                    <br>
+                    <br>
+                    <div>Clickable player profiles (for transparency) (0% done)</div>
+                    <div class="feature_bar">
+                        <div class="feature_bar_inner" style="width:0%"></div>
+                    </div>
+                    <br>
+                </div>
+                <h1 id="v2.0.0">v2.0.0</h1>
                 <p>
                     this is probably the biggest update since the original release. Hope you all enjoy. BTW it takes an hour to get all my data now. So thats nice
                 </p>
